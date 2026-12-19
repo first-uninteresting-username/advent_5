@@ -1,5 +1,11 @@
 {pkgs, ...}: {
-  packages = [pkgs.git];
+  packages = with pkgs; [
+    git
+    vscode-langservers-extracted
+    emmet-language-server
+    superhtml
+    prettier
+  ];
 
   git-hooks.hooks = {
     check-added-large-files.enable = true;
