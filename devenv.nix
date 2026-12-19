@@ -20,4 +20,8 @@
     check-yaml.enable = true;
     alejandra.enable = true;
   };
+
+  scripts.preview.exec = ''
+    ${pkgs.live-server}/bin/live-server "$DEVENV_ROOT/src" -o -H 127.0.0.1 -p 8081
+  '';
 }
