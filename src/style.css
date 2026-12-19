@@ -136,6 +136,11 @@ ul {
     line-height: 1.5rem;
 }
 
+.scrollable-article {
+    height: 100%;
+    overflow: auto;
+}
+
 .song {
     margin: 0.5rem 0 0;
 }
@@ -150,6 +155,18 @@ ul {
     font-size: 0.8rem;
 }
 
+#bottom-drawer {
+    bottom: -1.5rem;
+    left: 5rem;
+    width: 19rem;
+    height: 15rem;
+    padding-bottom: 2rem;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(12rem);
+}
+
 #left-drawer {
     top: 1.5rem;
     left: -1.5rem;
@@ -160,6 +177,18 @@ ul {
 
 #left-drawer:hover {
     transform: translateX(-12rem);
+}
+
+#right-drawer {
+    top: 1.5rem;
+    right: -1.5rem;
+    width: 15rem;
+    height: 13rem;
+    padding-right: 2rem;
+}
+
+#right-drawer:hover {
+    transform: translateX(12rem);
 }
 
 #top-drawer {
